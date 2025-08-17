@@ -1,0 +1,83 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.39.33523.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/medve/source/repos/каталог файловой системы — копия/каталог файловой системы/sorting.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "e37f04753d77ff3fbc7eedc572055f2ee79bc344c4b535e6a2b13f36e9685165"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/medve/source/repos/каталог файловой системы — копия/каталог файловой системы/sorting.h"
+          },
+          "hashes": {
+            "sha-256": "8ae5808e9eb361280d0c6ac48594ac8f268beaf5367a54af8b9824d56f210aff"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/medve/source/repos/каталог файловой системы — копия/каталог файловой системы/list.h"
+          },
+          "hashes": {
+            "sha-256": "21ba822d2bd8880f98a2679b3264189de76c35aabdda5f90d9ea0d2e01e240b9"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/medve/source/repos/каталог файловой системы — копия/каталог файловой системы/fileinfo.h"
+          },
+          "hashes": {
+            "sha-256": "12c20517613fb3cc2579564ba53c7b4bfc4a69e5623233238f35f95457a6368e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/medve/source/repos/каталог файловой системы — копия/каталог файловой системы/catalogoperations.h"
+          },
+          "hashes": {
+            "sha-256": "83308a6c5a423a1e9e73f4ff64ac7aec1012a05797da2dec72c346a48a05288b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/medve/source/repos/каталог файловой системы — копия/каталог файловой системы/interfacehelpers.h"
+          },
+          "hashes": {
+            "sha-256": "420c4ad4fdf792da8352b7a866e0693e9c8beb4aa7e9033e4f9aa3f78bbb0415"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/medve/source/repos/каталог файловой системы — копия/каталог файловой системы/inputhelpers.h"
+          },
+          "hashes": {
+            "sha-256": "0cba538fa2da86ecbdddfe46130c68944e5754b719fcadb9ae88243dc7cfe469"
+          }
+        }
+      ]
+    }
+  ]
+}
